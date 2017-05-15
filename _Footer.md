@@ -1,1 +1,1 @@
-[Wiki Homepage](/evangipson/vueture-game/wiki)
+[Wiki Homepage](/evangipson/vueture-game/wiki) • [Vueture GitHub](/evangipson/vueture-game) • [Vueture](http://evangipson.com/vueture)
