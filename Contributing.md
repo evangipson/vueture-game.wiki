@@ -1,10 +1,12 @@
 Thank you for your interest in contributing to Vueture! You can [contribute code](/evangipson/vueture-game/wiki/contributing#code), and [contribute ideas](/evangipson/vueture-game/wiki/contributing#ideas)!
 
 # Code
-## Contributing Code
-Have a look at the [issues with vueture](https://github.com/evangipson/vueture-game/issues), and create a pull request containing your code so it can be reviewed be merged into the source!
 
-I will run all new javascript through [JSHint](http://jshint.com/) before merging into master.
+This section assumes you've read and understood the [Vueture local setup page](/evangipson/vueture-game/wiki/setup).
+
+If you don't feel like reading that, you could just let me know about any issues you have by looking at the [issues with vueture](https://github.com/evangipson/vueture-game/issues), and creating a pull request containing your code so it can be reviewed be merged into the source! As a note, I will run all new javascript through [JSHint](http://jshint.com/) before merging into master.
+
+If you'd like to avoid some time in peer review in your pull request, just follow these guidelines!
 
 ### Code Style Guidelines
 
