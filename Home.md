@@ -1,4 +1,4 @@
-Hey, welcome to the [Vueture](http://evangipson.com/vueture) wiki! **Vueture** is a real-time multiplayer business game that is written using [vue.js](https://vuejs.org/) and [firebase](https://firebase.google.com/). The aim of the game is to buy businesses cheap, grow them either by managing them yourself or hiring managers to manage your businesses for you, although that can get costly!
+Hey, welcome to the [Vueture](http://evangipson.com/vueture) wiki! **Vueture** is a real-time multiplayer business game that is written using [vue.js](https://vuejs.org/) and [firebase](https://firebase.google.com/). The aim of the game is to buy businesses cheap and grow them by hiring great staff, although that can get costly!
 
 ## Resources
 - [Strategy Guides](/evangipson/vueture-game/wiki/strategies)
