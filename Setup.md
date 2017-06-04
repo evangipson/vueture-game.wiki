@@ -1,6 +1,7 @@
 ## Built With
-* SCSS
+* [SCSS](http://sass-lang.com/)
   * [Bulma](http://bulma.io/)
+* [TypeScript](https://www.typescriptlang.org/)
 * JavaScript
   * [Vue.js](https://vuejs.org/)
   * [vue-router](https://router.vuejs.org/en/essentials/getting-started.html)
