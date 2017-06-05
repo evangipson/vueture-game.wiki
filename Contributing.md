@@ -17,8 +17,7 @@ If you'd like to avoid some time in peer review in your pull request, just follo
 <div>{{foo}}</div>
 ...
 <script>
-// We need our database for the firebaseInterface
-import database from "../js/db";
+import * as Database from "../ts/db";
 
 export default {
     /* We can run the firebase stuff when the component gets "mounted"
@@ -28,7 +27,7 @@ export default {
         /* Cast our instance of "this" to a scope that
          * firebase can understand. */
         var vm = this;
-        database.firebaseInterface.db.ref("foo").on("value", function(snapshot) {
+        Database.db().ref("foo").on("value", function(snapshot) {
             vm.foo = snapshot.val();
         });
     },
